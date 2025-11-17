@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MountainPeak</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; background: #f4f4f4; }
+    header { background: #fff; padding: 20px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #ddd; }
+    .logo { font-size: 24px; font-weight: bold; }
+    nav { display: flex; gap: 15px; }
+    nav a { text-decoration: none; color: #333; padding: 6px 12px; border-radius: 4px; }
+    nav a:hover { background: #e6e6e6; }
+
+    .hero { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 60px 20px; background: #d7e2da; }
+    .hero h1 { font-size: 36px; margin: 0; }
+    .hero p { margin-top: 10px; max-width: 500px; }
+    .btn { margin-top: 20px; padding: 12px 22px; background: #333; color: #fff; border-radius: 5px; text-decoration: none; }
+
+    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; padding: 40px; }
+    .card { background: white; padding: 20px; border-radius: 8px; text-align: center; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+
+    .content-section { padding: 40px; max-width: 900px; margin: auto; }
+    .content-section img { width: 100%; border-radius: 8px; margin-top: 20px; }
+
+    .related { padding: 40px; background: #fff; }
+    .related h2 { text-align: center; margin-bottom: 20px; }
+    .related-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    .related-item { background: #eee; padding: 20px; border-radius: 8px; text-align: center; }
+
+    @media(max-width: 600px){
+      nav { display: none; }
+      header { justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">MountainPeak</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Trails</a>
+      <a href="#">Guides</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Explore Majestic Mountains</h1>
+    <p>Discover breathtaking peaks, hidden valleys, and curated hiking routes for every explorer.</p>
+    <a href="#" class="btn">Start Your Journey</a>
+  </section>
+
+  <section class="features">
+    <div class="card">Top Hiking Trails</div>
+    <div class="card">Beginner-Friendly Routes</div>
+    <div class="card">Mountain Survival Tips</div>
+  </section>
+
+  <section class="content-section">
+    <h2>A Guide to Safe Mountain Hiking</h2>
+    <p>Knowing the terrain and preparing essential gear can elevate your mountain adventure. Always check the weather, stay hydrated, and follow marked trails for a safe experience.</p>
+    <img src="" alt="Mountain Gear Placeholder" />
+    <p>Pack lightweight layers, quality boots, and navigation tools to stay comfortable and prepared during your ascent.</p>
+  </section>
+
+  <section class="related">
+    <h2>Related Mountain Guides</h2>
+    <div class="related-grid">
+      <div class="related-item">Best Peaks for Beginners</div>
+      <div class="related-item">Top 2025 Mountain Destinations</div>
+      <div class="related-item">Essential Gear Checklist</div>
+    </div>
+  </section>
+</body>
+</html>
